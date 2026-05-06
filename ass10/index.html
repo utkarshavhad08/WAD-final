@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>User Registration</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+<div class="container">
+    <h2>User Registration Form</h2>
+
+    <form onsubmit="return validateForm()">
+
+        <!-- Name -->
+        Name:
+        <input type="text" id="name">
+        <span id="nameMsg"></span><br><br>
+
+        <!-- Password -->
+        Password:
+        <input type="password" id="password">
+        <span id="passMsg"></span><br><br>
+
+        <!-- Email -->
+        Email:
+        <input type="text" id="email">
+        <span id="emailMsg"></span><br><br>
+
+        <!-- Phone -->
+        Phone:
+        <select id="code">
+            <option value="+91">+91</option>
+            <option value="+1">+1</option>
+            <option value="+44">+44</option>
+        </select>
+        <input type="text" id="mobile" placeholder="10 digit number">
+        <span id="mobileMsg"></span><br><br>
+
+        <!-- Sex -->
+        Sex:
+        <input type="radio" name="sex" value="Male">Male
+        <input type="radio" name="sex" value="Female">Female
+        <span id="sexMsg"></span><br><br>
+
+        <!-- DOB -->
+        Date of Birth:
+        <select id="day">
+            <option>Day</option>
+        </select>
+
+        <select id="month">
+            <option>Month</option>
+        </select>
+
+        <select id="year">
+            <option>Year</option>
+        </select>
+        <span id="dobMsg"></span><br><br>
+
+        <!-- Languages -->
+        Languages Known:<br>
+        <input type="checkbox" name="lang" value="English"> English
+        <input type="checkbox" name="lang" value="Marathi"> Marathi
+        <input type="checkbox" name="lang" value="Hindi"> Hindi
+        <input type="checkbox" name="lang" value="Tamil"> Tamil
+        <span id="langMsg"></span><br><br>
+
+        <!-- Address -->
+        Address:<br>
+        <textarea id="address"></textarea>
+        <span id="addrMsg"></span><br><br>
+
+        <button type="submit">Register</button>
+
+    </form>
+</div>
+
+</body>
+</html>

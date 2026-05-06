@@ -1,0 +1,20 @@
+git init
+
+
+git config --global user.name "Your Name"
+git config --global user.email "yourgmail@gmail.com"
+
+Step 7: Add Project Files
+git add .
+
+
+git commit -m "First Commit"
+
+Copy Repository URL
+
+Step 11: Connect VS Code Project to GitHub
+git remote add origin https://github.com/username/student-project.git
+
+Step 12: Push Code to GitHub
+git branch -M main
+git push -u origin main

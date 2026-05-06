@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>CSS Types Demo</title>
+
+    <!-- Internal CSS -->
+    <style>
+        body {
+            background-color: lightyellow;
+        }
+
+        h2 {
+            color: blue;
+            text-align: center;
+        }
+
+        .internal-box {
+            border: 2px solid black;
+            padding: 10px;
+            background-color: lightgreen;
+        }
+    </style>
+
+    <!-- External CSS link -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <h2>CSS Demonstration</h2>
+
+    <!-- Inline CSS -->
+    <p style="color: red; font-size: 18px;">
+        This paragraph is styled using INLINE CSS.
+    </p>
+
+    <!-- Internal CSS -->
+    <div class="internal-box">
+        This box is styled using INTERNAL CSS.
+    </div>
+
+    <br>
+
+    <!-- External CSS -->
+    <div class="external-box">
+        This box is styled using EXTERNAL CSS.
+    </div>
+
+</body>
+</html>

@@ -1,0 +1,7 @@
+.external-box {
+    border: 2px dashed blue;
+    padding: 10px;
+    background-color: lightpink;
+    color: black;
+    width: 300px;
+}

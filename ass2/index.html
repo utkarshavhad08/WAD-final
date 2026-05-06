@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Registration Form</title>
+    <script src="script.js" defer></script>
+
+    <style>
+        body{ background-color: rgb(225, 120, 204);}
+        .error { color: red; }
+        .success { color: green; }
+        input, textarea { margin-bottom: 5px; }
+    </style>
+</head>
+
+<body>
+    <h2>Registration Form</h2>
+
+    <form name="regForm" onsubmit="return validateForm()">
+        
+        First Name: <input type="text" name="fname" id="fname">
+        <span id="fnameMsg"></span><br><br>
+
+        Last Name: <input type="text" name="lname" id="lname">
+        <span id="lnameMsg"></span><br><br>
+
+        Password: <input type="password" name="password" id="password">
+        <span id="passMsg"></span><br><br>
+
+        Email: <input type="text" name="email" id="email">
+        <span id="emailMsg"></span><br><br>
+
+        Mobile: <input type="text" name="mobile" id="mobile">
+        <span id="mobileMsg"></span><br><br>
+
+        Address: <textarea name="address" id="address"></textarea>
+        <span id="addrMsg"></span><br><br>
+
+        <input type="submit" value="Register">
+    </form>
+</body>
+</html>

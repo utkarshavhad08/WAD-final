@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Stored Data</title>
+</head>
+
+<body>
+    <h2>Registered Users</h2>
+
+    <table border="1" id="dataTable">
+        <tr>
+            <th>First Name</th>
+            <th>Last Name</th>
+            <th>Email</th>
+            <th>Mobile</th>
+        </tr>
+    </table>
+
+    <script>
+        let users = JSON.parse(localStorage.getItem("users")) || [];
+        let table = document.getElementById("dataTable");
+
+        users.forEach(user => {
+            let row = table.insertRow();
+
+            row.insertCell(0).innerHTML = user.fname;
+            row.insertCell(1).innerHTML = user.lname;
+            row.insertCell(2).innerHTML = user.email;
+            row.insertCell(3).innerHTML = user.mobile;
+        });
+    </script>
+</body>
+</html>

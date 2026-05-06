@@ -1,0 +1,47 @@
+body {
+    font-family: Arial;
+    background: #e79f9f;
+}
+
+.container {
+    width: 320px;
+    margin: 100px auto;
+    padding: 20px;
+    background: rgb(214, 213, 114);
+    box-shadow: 0 0 10px gray;
+    border-radius: 10px;
+}
+
+h2 {
+    text-align: center;
+}
+
+input {
+    width: 100%;
+    padding: 8px;
+    margin-top: 5px;
+}
+
+/* Hint text */
+.hint {
+    color: rgb(0, 0, 0);
+    font-size: 12px;
+    display: block;
+    margin-bottom: 5px;
+}
+.but{
+    background-color: white;
+    margin-left: 125px;
+    
+}
+
+/* Messages */
+.error {
+    color: red;
+    font-size: 13px;
+}
+
+.success {
+    color: green;
+    font-size: 15px;
+}

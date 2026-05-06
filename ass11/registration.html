@@ -1,0 +1,80 @@
+regist<!DOCTYPE html>
+<html>
+<head>
+    <title>Registration Form</title>
+    <style>
+        body {
+            font-family: Arial;
+            background-color: #f2f2f2;
+        }
+
+        .form-box {
+            width: 350px;
+            margin: auto;
+            padding: 20px;
+            background-color: white;
+            border: 1px solid gray;
+            border-radius: 5px;
+        }
+
+        h2 {
+            text-align: center;
+        }
+
+        input, select, textarea {
+            width: 100%;
+            padding: 8px;
+            margin-top: 5px;
+            margin-bottom: 10px;
+        }
+
+        input[type="submit"] {
+            background-color: green;
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+
+        input[type="submit"]:hover {
+            background-color: darkgreen;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="form-box">
+    <h2>Registration Form</h2>
+
+    <form>
+        Name:
+        <input type="text" placeholder="Enter your name">
+
+        Email:
+        <input type="email" placeholder="Enter your email">
+
+        Password:
+        <input type="password" placeholder="Enter password">
+
+        Gender:
+        <input type="radio" name="gender"> Male
+        <input type="radio" name="gender"> Female
+
+        <br><br>
+
+        Course:
+        <select>
+            <option>BCA</option>
+            <option>BSc IT</option>
+            <option>Computer Engineering</option>
+        </select>
+
+        Address:
+        <textarea rows="3"></textarea>
+
+        <input type="submit" value="Register">
+    </form>
+</div>
+
+</body>
+</html>

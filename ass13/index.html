@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>User Login</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+<div class="container">
+    <h2>User Login</h2>
+
+    <form onsubmit="return validateLogin()">
+
+        <label>Username</label>
+        <input type="text" id="username">
+
+        <!-- Format info -->
+        <small class="hint">
+            Must include: A-Z, a-z, number, special character, min 8 characters <br>
+            Example: <b>Abc@1234</b>
+        </small>
+
+        <span id="userMsg"></span><br><br>
+
+        <label>Password</label>
+        <input type="password" id="password">
+
+        <!-- Format info -->
+        <small class="hint">
+            Must include: 1 capital letter, 1 special character, min 8 characters <br>
+            Example: <b>Password@1</b>
+        </small>
+
+        <span id="passMsg"></span><br><br>
+
+        <button type="submit">Login</button>
+    </form>
+</div>
+</body>
+</html>
